@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "custom_creds"
+version = "0.1.0"
+description = "Example external token credential package, installed into the venv alongside dbt."
+requires-python = ">=3.9"
+dependencies = [
+    "azure-core>=1.30",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["custom_creds*"]
